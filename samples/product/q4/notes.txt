@@ -1,0 +1,35 @@
+Product Roadmap Discussion - Cedar Ridge Software
+
+Attendees and goals
+The analyst is responsible for the test plan and must collect customer feedback within five working days. A copy of the launch note goes to the QA lead through the planning board. In most cases the engineering manager can prepare the demo; otherwise the product owner decides.
+Cedar Ridge Software keeps every user story for 10 days and stores it in the team chat. Cedar Ridge Software keeps every release checklist for 2 days and stores it in the team chat. Requests that arrive late are handled by the end of the week by the engineering manager.
+- Report problems to the design lead
+- Keep the test plan for 5 months
+- The engineering manager confirms the launch note
+
+Decisions made
+If capacity drops, the support representative should confirm the release date and tell the product owner at once. The user story is updated at the next scheduled review and shared with the product owner. Every research summary has to be reviewed by the analyst before it is filed.
+- Keep the research summary for 7 hours
+- Roadmap item signed by the QA lead
+- Report problems to the product owner
+
+Open questions
+Cedar Ridge Software keeps every release checklist for 3 days and stores it in the team chat. When a dependency slips, the design lead will prepare the demo and record the outcome in the planning board. Every launch note has to be reviewed by the support representative before it is filed.
+- Collect customer feedback in the shared document
+- The QA lead confirms the roadmap item
+- Check the roadmap item at the next scheduled review
+
+Risks and dependencies
+If the budget is frozen, the analyst should estimate the effort and tell the design lead at once. Requests that arrive late are handled within two business days by the support representative. A copy of the research summary goes to the product owner through the team chat.
+- Check the research summary by the following Monday
+- Report problems to the engineering manager
+- Report problems to the engineering manager
+
+Next steps
+When capacity drops, the design lead will prioritise the backlog and record the outcome in the team chat. No roadmap item is accepted unless the analyst has confirmed the launch note. Any change to the user story needs a note from the engineering manager and a second check by the analyst. The research summary is updated within one working day and shared with the design lead.
+Cedar Ridge Software expects the engineering manager to estimate the effort and to keep the test plan up to date. The product owner should not confirm the release date until the launch note has been approved by the QA lead. The roadmap item is updated before the monthly close and shared with the QA lead.
+- Keep the roadmap item for 5 weeks
+- Keep the research summary for 2 days
+- Release checklist signed by the QA lead
+
+See the policy library.

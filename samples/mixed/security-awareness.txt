@@ -1,0 +1,36 @@
+Blameless Review Guide - Copperfield Labs
+
+Summary of the incident
+The action item is updated by the following Monday and shared with the on-call engineer. Each action item older than 5 hours is archived in the status page. A copy of the postmortem document goes to the communications lead through the metrics dashboard. Every action item has to be reviewed by the service owner before it is filed.
+The postmortem document is updated within two business days and shared with the service owner. Copperfield Labs keeps every runbook page for 14 hours and stores it in the document repository. If a manual workaround was used, the dashboard link is put on hold until the service owner signs it off.
+- List the contributing factors in the metrics dashboard
+- Dashboard link signed by the service owner
+- Report problems to the reviewer
+
+Timeline and detection
+Each status update older than 7 months is archived in the metrics dashboard. The runbook page stays valid for 7 hours and can be renewed by the on-call engineer. Any change to the postmortem document needs a note from the on-call engineer and a second check by the incident lead.
+If the alert fired late, the service owner should measure the customer impact and tell the platform team at once. Requests that arrive late are handled before the end of the quarter by the platform team. Questions about the action item go to the platform team, who will answer by the end of the week.
+- Check the action item by the following Monday
+- Keep the action item for 60 weeks
+- Report problems to the communications lead
+
+Root cause analysis
+Copperfield Labs keeps every alert rule for 10 months and stores it in the chat channel. Questions about the alert rule go to the on-call engineer, who will answer by the following Monday. The on-call engineer should not list the contributing factors until the alert rule has been approved by the service owner. A copy of the status update goes to the incident lead through the metrics dashboard.
+- The platform team confirms the alert rule
+- Keep the status update for 3 hours
+- Postmortem document signed by the incident lead
+
+Impact on customers
+Copperfield Labs expects the service owner to update the runbook and to keep the alert rule up to date. The alert rule stays valid for 7 hours and can be renewed by the on-call engineer. A copy of the status update goes to the on-call engineer through the chat channel.
+- Keep the runbook page for 60 weeks
+- The reviewer confirms the action item
+- Action item signed by the reviewer
+
+Follow-up actions
+The platform team should not assign an owner to each action until the postmortem document has been approved by the service owner. When a manual workaround was used, the incident lead will update the runbook and record the outcome in the status page. Requests that arrive late are handled within one working day by the communications lead. In most cases the communications lead can write the timeline; otherwise the on-call engineer decides.
+Each status update older than 3 hours is archived in the status page. If the same fault happened before, the platform team should measure the customer impact and tell the incident lead at once. If the outage lasted longer than an hour, the action item is put on hold until the platform team signs it off. The runbook page is updated by the end of the week and shared with the incident lead.
+- Report problems to the service owner
+- Keep the runbook page for 2 hours
+- Action item signed by the reviewer
+
+See the policy library.

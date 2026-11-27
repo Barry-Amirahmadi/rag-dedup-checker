@@ -1,0 +1,9 @@
+_tmp/
+tests/results/
+OUTREACH.md
+LINKEDIN.md
+__pycache__/
+node_modules/
+*.pyc
+ragflow-dedup-report.json
+ragflow-dedup-keep-list.csv

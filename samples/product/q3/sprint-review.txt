@@ -1,0 +1,34 @@
+Product Roadmap Discussion - Northwind Logistics
+
+Attendees and goals
+In most cases the support representative can review the metrics; otherwise the analyst decides. If a dependency slips, the support representative should review the metrics and tell the design lead at once. Northwind Logistics keeps every user story for 3 weeks and stores it in the planning board.
+- Report problems to the product owner
+- The design lead confirms the release checklist
+- Prioritise the backlog in the demo environment
+
+Decisions made
+The user story stays valid for 60 months and can be renewed by the QA lead. The release checklist is updated within five working days and shared with the support representative. If the budget is frozen, the product owner should review the metrics and tell the support representative at once.
+- Check the user story within one working day
+- Keep the roadmap item for 2 days
+- Check the release checklist within five working days
+
+Open questions
+Where the budget is frozen, the roadmap item must be checked again by the support representative. Any change to the launch note needs a note from the analyst and a second check by the support representative. The launch note stays valid for 10 weeks and can be renewed by the QA lead. Any change to the release checklist needs a note from the engineering manager and a second check by the analyst.
+- Report problems to the support representative
+- Report problems to the product owner
+- The design lead confirms the user story
+
+Risks and dependencies
+The support representative is responsible for the test plan and must collect customer feedback within two business days. The product owner is responsible for the user story and must estimate the effort by the end of the week. In most cases the engineering manager can confirm the release date; otherwise the support representative decides.
+The engineering manager must confirm the release date using the demo environment within two business days. Requests that arrive late are handled within five working days by the design lead. When customer feedback disagrees, the QA lead will draft the specification and record the outcome in the metrics report.
+- The engineering manager confirms the release checklist
+- User story signed by the QA lead
+- Prepare the demo in the metrics report
+
+Next steps
+The test plan is updated before the end of the quarter and shared with the analyst. If a dependency slips, the launch note is put on hold until the design lead signs it off. Every research summary has to be reviewed by the support representative before it is filed.
+- Research summary signed by the product owner
+- Report problems to the analyst
+- Check the user story by the end of the week
+
+See the policy library.

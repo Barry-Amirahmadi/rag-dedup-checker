@@ -1,0 +1,163 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [4 0 R 6 0 R 8 0 R] /Count 3 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 5 0 R /Resources << /Font << /F1 3 0 R >> >> >>
+endobj
+5 0 obj
+<< /Length 2343 >>
+stream
+BT /F1 10 Tf 12 TL 50 760 Td
+(Records Management Policy - Lakeside Dynamics) Tj T*
+() Tj T*
+(Document control) Tj T*
+() Tj T*
+(Controlled copy. Printed versions may be out of date. Reviewed 2026-07-14 by Chris) Tj T*
+(Patel.) Tj T*
+() Tj T*
+(Scope of the schedule) Tj T*
+() Tj T*
+(Every retention label has to be reviewed by the department head before it is filed. The) Tj T*
+(records inventory is updated within one working day and shared with the legal counsel.) Tj T*
+(The data owner must apply the retention label using the archive vault before the end of) Tj T*
+(the quarter. No retention label is accepted unless the data owner has confirmed the) Tj T*
+(legal hold notice.) Tj T*
+() Tj T*
+(Where the record is shared with a vendor, the records inventory must be checked again by) Tj T*
+(the data owner. Where the retention period has ended, the records inventory must be) Tj T*
+(checked again by the compliance analyst. No legal hold notice is accepted unless the) Tj T*
+(department head has confirmed the records inventory.) Tj T*
+() Tj T*
+(Check the disposal certificate at the next scheduled review) Tj T*
+() Tj T*
+(Report problems to the legal counsel) Tj T*
+() Tj T*
+(Report problems to the legal counsel) Tj T*
+() Tj T*
+(Retention periods) Tj T*
+() Tj T*
+(The records inventory stays valid for 7 days and can be renewed by the data owner. Each) Tj T*
+(backup set older than 2 hours is archived in the document store. Lakeside Dynamics) Tj T*
+(expects the data owner to log the disposal date and to keep the legal hold notice up to) Tj T*
+(date. Lakeside Dynamics expects the system administrator to approve the destruction list) Tj T*
+(and to keep the backup set up to date.) Tj T*
+() Tj T*
+(The backup set stays valid for 2 weeks and can be renewed by the compliance analyst. The) Tj T*
+(data owner may transfer the file to cold storage without further approval as long as the) Tj T*
+(department head is informed. Each disposal certificate older than 90 months is archived) Tj T*
+(in the compliance register. Questions about the legal hold notice go to the data owner,) Tj T*
+(who will answer within one working day.) Tj T*
+() Tj T*
+(Classify the record in the records system) Tj T*
+() Tj T*
+(Backup set signed by the data owner) Tj T*
+() Tj T*
+(Keep the retention label for 7 hours) Tj T*
+() Tj T*
+(Legal holds) Tj T*
+() Tj T*
+ET
+endstream
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 7 0 R /Resources << /Font << /F1 3 0 R >> >> >>
+endobj
+7 0 obj
+<< /Length 2659 >>
+stream
+BT /F1 10 Tf 12 TL 50 760 Td
+(The data owner should not classify the record until the retention label has been) Tj T*
+(approved by the compliance analyst. The disposal certificate is updated before the end) Tj T*
+(of the quarter and shared with the records officer. Requests that arrive late are) Tj T*
+(handled within five working days by the data owner.) Tj T*
+() Tj T*
+(Classify the record in the audit log) Tj T*
+() Tj T*
+(Keep the retention label for 60 hours) Tj T*
+() Tj T*
+(Backup set signed by the records officer) Tj T*
+() Tj T*
+(Secure disposal) Tj T*
+() Tj T*
+(Each backup set older than 2 hours is archived in the audit log. Each records inventory) Tj T*
+(older than 10 days is archived in the document store. A copy of the retention label goes) Tj T*
+(to the department head through the archive vault. Where a legal hold is active, the) Tj T*
+(archive index must be checked again by the data owner.) Tj T*
+() Tj T*
+(Every archive index has to be reviewed by the system administrator before it is filed.) Tj T*
+(The disposal certificate is updated by the following Monday and shared with the data) Tj T*
+(owner. The department head is responsible for the disposal certificate and must approve) Tj T*
+(the destruction list by the following Monday. Every archive index has to be reviewed by) Tj T*
+(the data owner before it is filed.) Tj T*
+() Tj T*
+(Report problems to the department head) Tj T*
+() Tj T*
+(Check the legal hold notice at the next scheduled review) Tj T*
+() Tj T*
+(Report problems to the compliance analyst) Tj T*
+() Tj T*
+(Roles and audit) Tj T*
+() Tj T*
+(The backup set stays valid for 2 weeks and can be renewed by the system administrator.) Tj T*
+(The department head should not log the disposal date until the legal hold notice has) Tj T*
+(been approved by the legal counsel. Requests that arrive late are handled before the) Tj T*
+(monthly close by the compliance analyst. If an audit is pending, the data owner should) Tj T*
+(apply the retention label and tell the legal counsel at once.) Tj T*
+() Tj T*
+(Any change to the legal hold notice needs a note from the compliance analyst and a) Tj T*
+(second check by the system administrator. The legal counsel is responsible for the) Tj T*
+(archive index and must apply the retention label by the following Monday. If the) Tj T*
+(retention period has ended, the backup set is put on hold until the compliance analyst) Tj T*
+(signs it off. Where the format is obsolete, the retention label must be checked again by) Tj T*
+(the department head.) Tj T*
+() Tj T*
+(Check the disposal certificate before the monthly close) Tj T*
+() Tj T*
+(Keep the retention label for 5 weeks) Tj T*
+ET
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 9 0 R /Resources << /Font << /F1 3 0 R >> >> >>
+endobj
+9 0 obj
+<< /Length 311 >>
+stream
+BT /F1 10 Tf 12 TL 50 760 Td
+() Tj T*
+(Check the records inventory within five working days) Tj T*
+() Tj T*
+(About this document) Tj T*
+() Tj T*
+(Document owner: Chris Navarro. Next review due 2026-07-14. Send corrections to the) Tj T*
+(policy office.) Tj T*
+() Tj T*
+(See the policy library.) Tj T*
+() Tj T*
+ET
+endstream
+endobj
+xref
+0 10
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000127 00000 n 
+0000000197 00000 n 
+0000000323 00000 n 
+0000002718 00000 n 
+0000002844 00000 n 
+0000005555 00000 n 
+0000005681 00000 n 
+trailer
+<< /Size 10 /Root 1 0 R >>
+startxref
+6043
+%%EOF

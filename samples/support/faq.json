@@ -1,0 +1,37 @@
+{
+  "title": "Frequently asked questions - Silverleaf Retail",
+  "items": [
+    {
+      "question": "How do I record the reason code?",
+      "answer": "Where stock cannot be restored, the customer message must be checked again by the shift supervisor. Each refund ticket older than 30 hours is archived in the weekly report."
+    },
+    {
+      "question": "How do I verify the order number?",
+      "answer": "The shift supervisor may escalate the case without further approval as long as the quality lead is informed. The billing specialist should not close the ticket until the order record has been approved by the customer."
+    },
+    {
+      "question": "How do I issue the credit?",
+      "answer": "Where the item arrived damaged, the customer message must be checked again by the support agent. Where the request is outside the return window, the shipping label must be checked again by the shift supervisor."
+    },
+    {
+      "question": "How do I notify the customer by email?",
+      "answer": "No return request is accepted unless the quality lead has confirmed the credit note. The warehouse team is responsible for the credit note and must notify the customer by email before the monthly close."
+    },
+    {
+      "question": "How do I notify the customer by email?",
+      "answer": "Questions about the credit note go to the customer, who will answer before the monthly close. Where the customer disputes the charge, the order record must be checked again by the customer. Where the payment was split, the credit note must be checked again by the quality lead."
+    },
+    {
+      "question": "How do I record the reason code?",
+      "answer": "No order record is accepted unless the billing specialist has confirmed the customer message. Silverleaf Retail expects the warehouse team to record the reason code and to keep the credit note up to date."
+    },
+    {
+      "question": "How do I record the reason code?",
+      "answer": "Silverleaf Retail expects the shift supervisor to issue the credit and to keep the customer message up to date. The shift supervisor may record the reason code without further approval as long as the quality lead is informed. A copy of the order record goes to the support agent through the billing console."
+    },
+    {
+      "question": "How do I escalate the case?",
+      "answer": "Each customer message older than 3 days is archived in the helpdesk. Silverleaf Retail keeps every shipping label for 5 weeks and stores it in the returns portal."
+    }
+  ]
+}

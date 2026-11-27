@@ -1,0 +1,110 @@
+:root {
+  --bg: #fafaf7;
+  --surface: #ffffff;
+  --text: #1c1f23;
+  --muted: #5a626b;
+  --border: #d9dce0;
+  --accent: #1f5fbf;
+  --accent-text: #ffffff;
+  --keep: #e7f4ea;
+  --warn: #8a4b00;
+  --exact: #1f6f43;
+  --same: #1f5fbf;
+  --near: #8a4b00;
+  --radius: 8px;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #14171a;
+    --surface: #1c2024;
+    --text: #e8eaed;
+    --muted: #a3abb4;
+    --border: #3a4046;
+    --accent: #7fb0ff;
+    --accent-text: #0e1114;
+    --keep: #1d3426;
+    --warn: #f0b36b;
+    --exact: #6fd39b;
+    --same: #7fb0ff;
+    --near: #f0b36b;
+  }
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font: 16px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+main { max-width: 60rem; margin: 0 auto; padding: 24px 16px 64px; }
+h1 { font-size: 1.75rem; margin: 0 0 8px; line-height: 1.2; }
+h2 { font-size: 1.15rem; margin: 28px 0 8px; }
+h3 { font-size: 1rem; margin: 0; }
+p { margin: 8px 0; }
+.lead { font-size: 1.05rem; max-width: 46rem; }
+.muted { color: var(--muted); font-size: 0.9rem; }
+code { background: var(--surface); border: 1px solid var(--border); border-radius: 4px; padding: 0 4px; }
+.privacy {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-left: 4px solid var(--exact);
+  border-radius: var(--radius);
+  padding: 4px 16px 12px;
+  margin-top: 16px;
+}
+.privacy h2 { margin-top: 12px; }
+.pickers, .settings { display: grid; gap: 16px; grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr)); }
+.field label { display: block; font-weight: 600; margin-bottom: 4px; }
+.row { display: flex; gap: 12px; align-items: center; }
+.row input[type="range"] { flex: 1; min-width: 0; }
+input[type="number"] { width: 5.5rem; }
+input[type="file"], select, input[type="number"] {
+  max-width: 100%;
+  font: inherit;
+  padding: 6px 8px;
+  color: var(--text);
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+}
+select { width: 100%; }
+button {
+  font: inherit;
+  padding: 8px 16px;
+  border-radius: 6px;
+  border: 1px solid var(--accent);
+  background: var(--accent);
+  color: var(--accent-text);
+  cursor: pointer;
+}
+button[disabled] { opacity: 0.45; cursor: not-allowed; }
+#clear { background: transparent; color: var(--accent); }
+:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+.actions { display: flex; flex-wrap: wrap; gap: 12px; margin: 12px 0; }
+.advanced { margin-top: 12px; }
+.status { min-height: 1.5em; color: var(--muted); }
+.stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(8rem, 1fr)); gap: 12px; list-style: none; padding: 0; margin: 8px 0; }
+.stats li { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 10px 12px; }
+.stats strong { display: block; font-size: 1.4rem; line-height: 1.2; }
+.stats span { color: var(--muted); font-size: 0.85rem; }
+.empty { color: var(--muted); }
+.group { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); margin: 16px 0; padding: 12px 12px 4px; }
+.group header { display: flex; flex-wrap: wrap; gap: 4px 12px; align-items: baseline; margin-bottom: 8px; }
+.badge { font-size: 0.8rem; font-weight: 600; padding: 1px 8px; border-radius: 999px; border: 1px solid currentColor; }
+.badge-exact { color: var(--exact); }
+.badge-same-text { color: var(--same); }
+.badge-near { color: var(--near); }
+.table-wrap { overflow-x: auto; }
+table { border-collapse: collapse; width: 100%; font-size: 0.92rem; }
+th, td { text-align: left; padding: 6px 8px; border-top: 1px solid var(--border); vertical-align: top; }
+th { font-weight: 600; color: var(--muted); border-top: 0; white-space: nowrap; }
+td.path, .path { overflow-wrap: anywhere; word-break: break-word; }
+tr.is-keep td { background: var(--keep); }
+.warn { color: var(--warn); font-size: 0.82rem; }
+details { margin: 12px 0; }
+summary { cursor: pointer; font-weight: 600; }
+#notes ul { padding-left: 20px; }
+#notes li { overflow-wrap: anywhere; }
+.how ul { padding-left: 20px; }
+.how li { margin: 6px 0; }

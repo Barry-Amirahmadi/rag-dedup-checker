@@ -1,0 +1,15 @@
+{
+  "name": "rag-dedup-checker",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Pre-ingestion duplicate checker for RAG knowledge bases. No dependencies, no build step.",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "corpus": "python tools/make_corpus.py",
+    "test": "node --test tests/dedup.test.mjs",
+    "test:browser": "node tests/browser.test.mjs",
+    "test:python": "python -m unittest discover -s tests -p \"test_*.py\" -v",
+    "serve": "node tools/serve.mjs"
+  }
+}

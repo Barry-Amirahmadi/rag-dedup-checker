@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' blob:; style-src 'self'; connect-src https://cdnjs.cloudflare.com blob:; worker-src blob:; base-uri 'none'; form-action 'none'; img-src data:">
+<meta name="description" content="Find duplicate and near-duplicate documents before you add them to a RAG knowledge base. Runs entirely in your browser.">
+<title>RAG Duplicate Checker</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="src/style.css">
+</head>
+<body>
+<main id="app">
+  <header class="top">
+    <h1>RAG duplicate checker</h1>
+    <p class="lead">Find identical, re-saved and lightly edited copies of documents <em>before</em> you add them to a knowledge base such as RAGFlow. You get groups, a suggested file to keep, and a keep-list you can export.</p>
+  </header>
+
+  <section class="privacy" aria-labelledby="privacy-h">
+    <h2 id="privacy-h">Your files stay on your computer</h2>
+    <p>The page reads the files you choose inside your browser. It does not upload them and has no server to send them to. The only network request it can make is to load the PDF and DOCX readers from a public code library (cdnjs), and only if you choose a PDF or DOCX file. The page's security policy blocks every other destination.</p>
+  </section>
+
+  <section class="controls" aria-labelledby="controls-h">
+    <h2 id="controls-h">1. Choose what to check</h2>
+    <div class="pickers">
+      <div class="field">
+        <label for="pick-folder">A folder, including its subfolders</label>
+        <input type="file" id="pick-folder" webkitdirectory>
+      </div>
+      <div class="field">
+        <label for="pick-files">Or individual files</label>
+        <input type="file" id="pick-files" multiple>
+      </div>
+    </div>
+    <p class="muted">Reads .txt, .md, .html, .csv, .tsv, .json, .pdf and .docx. Other files are still compared by their exact bytes. You can pick more than once; each pick is added to the list.</p>
+
+    <h2>2. Set how strict to be</h2>
+    <div class="settings">
+      <div class="field">
+        <label for="threshold">Similarity needed to call two files near duplicates</label>
+        <div class="row">
+          <input type="range" id="threshold" min="0.5" max="1" step="0.01" value="0.85" aria-describedby="threshold-help">
+          <input type="number" id="threshold-number" min="0.5" max="1" step="0.01" value="0.85" aria-label="Similarity threshold, between 0.50 and 1.00">
+        </div>
+        <p class="muted" id="threshold-help">1.00 means identical text. 0.85 is the default. Lower values find more heavily edited copies and also more look-alike documents.</p>
+      </div>
+      <div class="field">
+        <label for="keep-rule">Suggested file to keep in each group</label>
+        <select id="keep-rule"></select>
+        <p class="muted">You can override any group below. Changing the rule resets your manual choices.</p>
+      </div>
+    </div>
+    <details class="advanced">
+      <summary>Advanced</summary>
+      <div class="field">
+        <label for="shingle">Words per shingle</label>
+        <select id="shingle">
+          <option value="2">2</option>
+          <option value="3" selected>3 (default)</option>
+          <option value="4">4</option>
+          <option value="5">5</option>
+        </select>
+        <p class="muted">Texts are compared as sets of overlapping word runs. Shorter runs forgive small edits more; longer runs are stricter.</p>
+      </div>
+    </details>
+    <div class="actions">
+      <button type="button" id="clear" disabled>Clear the list</button>
+    </div>
+  </section>
+
+  <section aria-labelledby="results-h">
+    <h2 id="results-h">3. Review</h2>
+    <p id="status" role="status" aria-live="polite" class="status">Waiting for files.</p>
+    <div id="summary"></div>
+    <div id="groups"></div>
+    <div id="notes"></div>
+  </section>
+
+  <section class="exports" aria-labelledby="export-h">
+    <h2 id="export-h">4. Export</h2>
+    <div class="actions">
+      <button type="button" id="export-csv" disabled>Keep-list CSV</button>
+      <button type="button" id="export-json" disabled>Full report (JSON)</button>
+    </div>
+    <p class="muted">The CSV has one row per file with the action <code>keep</code> or <code>remove</code>. Upload the rows marked <code>keep</code>. The page never deletes anything.</p>
+  </section>
+
+  <section class="how" aria-labelledby="how-h">
+    <h2 id="how-h">How it works, and what it cannot do</h2>
+    <ul>
+      <li><strong>Identical files:</strong> same SHA-256 of the bytes, whatever the file name.</li>
+      <li><strong>Same text, other format, or lightly edited:</strong> the text is extracted, lower-cased and split into words; overlapping runs of three words (shingles) are hashed; MinHash narrows the candidates and the exact Jaccard similarity of the two shingle sets decides. Files are grouped with union-find.</li>
+      <li>File names and folders are never used to decide. A file re-uploaded with the same name but new content stays separate.</li>
+      <li>A group is a suggestion. Some duplicates are intentional, for example the same file in two datasets with different parse settings. You decide.</li>
+      <li>A scanned PDF with no text layer can only be matched by exact bytes. Two versions with many edits can fall below the threshold. Copies of a policy for two regions with different numbers can score close to it; look at the similarity before you skip a file.</li>
+      <li>Very large folders run in your browser's memory. Files over 300 MB are not read.</li>
+    </ul>
+  </section>
+</main>
+<script type="module" src="src/app.js"></script>
+</body>
+</html>

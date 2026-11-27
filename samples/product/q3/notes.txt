@@ -1,0 +1,36 @@
+Sprint Review Minutes - Copperfield Labs
+
+Attendees and goals
+A copy of the test plan goes to the analyst through the metrics report. A copy of the research summary goes to the support representative through the shared document. No test plan is accepted unless the design lead has confirmed the research summary. The release checklist is updated before the monthly close and shared with the QA lead.
+- The analyst confirms the roadmap item
+- Check the user story before the end of the quarter
+- Keep the research summary for 5 months
+
+Decisions made
+The QA lead is responsible for the test plan and must collect customer feedback at the next scheduled review. If the scope grows, the product owner should draft the specification and tell the analyst at once. The test plan stays valid for 14 weeks and can be renewed by the design lead. Questions about the roadmap item go to the product owner, who will answer within five working days.
+If a dependency slips, the product owner should prioritise the backlog and tell the support representative at once. Questions about the launch note go to the QA lead, who will answer within one working day. Requests that arrive late are handled by the end of the week by the design lead.
+- The analyst confirms the user story
+- Review the metrics in the demo environment
+- Roadmap item signed by the QA lead
+
+Open questions
+No test plan is accepted unless the product owner has confirmed the user story. If customer feedback disagrees, the design lead should prepare the demo and tell the support representative at once. Questions about the user story go to the QA lead, who will answer before the end of the quarter. The product owner must draft the specification using the team chat at the next scheduled review.
+Where a dependency slips, the launch note must be checked again by the QA lead. Copperfield Labs keeps every research summary for 3 hours and stores it in the shared document. Copperfield Labs keeps every release checklist for 7 hours and stores it in the team chat.
+- Roadmap item signed by the engineering manager
+- Report problems to the design lead
+- Keep the launch note for 10 months
+
+Risks and dependencies
+In most cases the support representative can draft the specification; otherwise the engineering manager decides. If customer feedback disagrees, the support representative should confirm the release date and tell the design lead at once. The analyst may estimate the effort without further approval as long as the product owner is informed.
+If the budget is frozen, the user story is put on hold until the product owner signs it off. The launch note is updated before the monthly close and shared with the engineering manager. No roadmap item is accepted unless the design lead has confirmed the launch note. Any change to the user story needs a note from the analyst and a second check by the engineering manager.
+- Release checklist signed by the analyst
+- Research summary signed by the QA lead
+- Check the roadmap item before the monthly close
+
+Next steps
+In most cases the QA lead can review the metrics; otherwise the design lead decides. Questions about the release checklist go to the QA lead, who will answer by the following Monday. Copperfield Labs keeps every launch note for 10 weeks and stores it in the metrics report.
+- The analyst confirms the test plan
+- Test plan signed by the design lead
+- Prioritise the backlog in the team chat
+
+See the policy library.

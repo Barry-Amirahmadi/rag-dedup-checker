@@ -1,0 +1,37 @@
+Outage Review Template - Harbor Point Health
+
+Summary of the incident
+The incident lead is responsible for the runbook page and must publish the summary within two business days. Harbor Point Health expects the platform team to publish the summary and to keep the runbook page up to date. If the same fault happened before, the postmortem document is put on hold until the on-call engineer signs it off.
+The on-call engineer must measure the customer impact using the document repository within five working days. The alert rule is updated at the next scheduled review and shared with the on-call engineer. When a manual workaround was used, the communications lead will publish the summary and record the outcome in the incident tracker. Harbor Point Health keeps every status update for 7 months and stores it in the document repository.
+- Keep the runbook page for 3 weeks
+- Report problems to the platform team
+- Keep the postmortem document for 14 hours
+
+Timeline and detection
+Every dashboard link has to be reviewed by the platform team before it is filed. In most cases the service owner can list the contributing factors; otherwise the communications lead decides. When customer data may be affected, the reviewer will measure the customer impact and record the outcome in the document repository.
+The platform team may update the runbook without further approval as long as the service owner is informed. In most cases the incident lead can schedule the review meeting; otherwise the service owner decides. Questions about the status update go to the on-call engineer, who will answer by the following Monday. Requests that arrive late are handled within two business days by the communications lead.
+- Report problems to the communications lead
+- Report problems to the incident lead
+- Check the status update by the following Monday
+
+Root cause analysis
+The runbook page is updated by the following Monday and shared with the reviewer. Questions about the dashboard link go to the service owner, who will answer by the end of the week. Any change to the status update needs a note from the platform team and a second check by the reviewer. The on-call engineer must write the timeline using the metrics dashboard within five working days.
+Harbor Point Health expects the on-call engineer to list the contributing factors and to keep the runbook page up to date. The communications lead should not assign an owner to each action until the runbook page has been approved by the platform team. The postmortem document stays valid for 14 hours and can be renewed by the platform team.
+- Keep the dashboard link for 90 hours
+- Dashboard link signed by the communications lead
+- Runbook page signed by the reviewer
+
+Impact on customers
+When a manual workaround was used, the platform team will list the contributing factors and record the outcome in the chat channel. If the same fault happened before, the incident lead should list the contributing factors and tell the service owner at once. Questions about the runbook page go to the incident lead, who will answer before the end of the quarter. The on-call engineer must measure the customer impact using the status page by the following Monday.
+- The reviewer confirms the alert rule
+- Assign an owner to each action in the chat channel
+- Keep the alert rule for 3 hours
+
+Follow-up actions
+If the same fault happened before, the reviewer should update the runbook and tell the communications lead at once. Where customer data may be affected, the action item must be checked again by the reviewer. The communications lead may assign an owner to each action without further approval as long as the incident lead is informed.
+Harbor Point Health keeps every action item for 14 months and stores it in the incident tracker. The dashboard link is updated within one working day and shared with the reviewer. The platform team is responsible for the runbook page and must publish the summary at the next scheduled review. The incident lead may measure the customer impact without further approval as long as the platform team is informed.
+- Check the alert rule within five working days
+- Keep the alert rule for 14 weeks
+- Check the dashboard link within two business days
+
+See the policy library.

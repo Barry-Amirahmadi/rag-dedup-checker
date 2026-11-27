@@ -1,0 +1,133 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [4 0 R 6 0 R] /Count 2 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 5 0 R /Resources << /Font << /F1 3 0 R >> >> >>
+endobj
+5 0 obj
+<< /Length 2442 >>
+stream
+BT /F1 10 Tf 12 TL 50 760 Td
+(Blameless Review Guide - Copperfield Labs) Tj T*
+() Tj T*
+(Summary of the incident) Tj T*
+() Tj T*
+(The action item is updated by the following Monday and shared with the on-call engineer.) Tj T*
+(Each action item older than 5 hours is archived in the status page. A copy of the) Tj T*
+(postmortem document goes to the communications lead through the metrics dashboard. Every) Tj T*
+(action item has to be reviewed by the service owner before it is filed.) Tj T*
+() Tj T*
+(The postmortem document is updated within two business days and shared with the service) Tj T*
+(owner. Copperfield Labs keeps every runbook page for 14 hours and stores it in the) Tj T*
+(document repository. If a manual workaround was used, the dashboard link is put on hold) Tj T*
+(until the service owner signs it off.) Tj T*
+() Tj T*
+(List the contributing factors in the metrics dashboard) Tj T*
+() Tj T*
+(Dashboard link signed by the service owner) Tj T*
+() Tj T*
+(Report problems to the reviewer) Tj T*
+() Tj T*
+(Timeline and detection) Tj T*
+() Tj T*
+(Each status update older than 7 months is archived in the metrics dashboard. The runbook) Tj T*
+(page stays valid for 7 hours and can be renewed by the on-call engineer. Any change to) Tj T*
+(the postmortem document needs a note from the on-call engineer and a second check by the) Tj T*
+(incident lead.) Tj T*
+() Tj T*
+(If the alert fired late, the service owner should measure the customer impact and tell) Tj T*
+(the platform team at once. Requests that arrive late are handled before the end of the) Tj T*
+(quarter by the platform team. Questions about the action item go to the platform team,) Tj T*
+(who will answer by the end of the week.) Tj T*
+() Tj T*
+(Check the action item by the following Monday) Tj T*
+() Tj T*
+(Keep the action item for 60 weeks) Tj T*
+() Tj T*
+(Report problems to the communications lead) Tj T*
+() Tj T*
+(Root cause analysis) Tj T*
+() Tj T*
+(Copperfield Labs keeps every alert rule for 10 months and stores it in the chat channel.) Tj T*
+(Questions about the alert rule go to the on-call engineer, who will answer by the) Tj T*
+(following Monday. The on-call engineer should not list the contributing factors until) Tj T*
+(the alert rule has been approved by the service owner. A copy of the status update goes) Tj T*
+(to the incident lead through the metrics dashboard.) Tj T*
+() Tj T*
+(The platform team confirms the alert rule) Tj T*
+() Tj T*
+ET
+endstream
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 7 0 R /Resources << /Font << /F1 3 0 R >> >> >>
+endobj
+7 0 obj
+<< /Length 1826 >>
+stream
+BT /F1 10 Tf 12 TL 50 760 Td
+(Keep the status update for 3 hours) Tj T*
+() Tj T*
+(Postmortem document signed by the incident lead) Tj T*
+() Tj T*
+(Impact on customers) Tj T*
+() Tj T*
+(Copperfield Labs expects the service owner to update the runbook and to keep the alert) Tj T*
+(rule up to date. The alert rule stays valid for 7 hours and can be renewed by the) Tj T*
+(on-call engineer. A copy of the status update goes to the on-call engineer through the) Tj T*
+(chat channel.) Tj T*
+() Tj T*
+(Keep the runbook page for 60 weeks) Tj T*
+() Tj T*
+(The reviewer confirms the action item) Tj T*
+() Tj T*
+(Action item signed by the reviewer) Tj T*
+() Tj T*
+(Follow-up actions) Tj T*
+() Tj T*
+(The platform team should not assign an owner to each action until the postmortem) Tj T*
+(document has been approved by the service owner. When a manual workaround was used, the) Tj T*
+(incident lead will update the runbook and record the outcome in the status page.) Tj T*
+(Requests that arrive late are handled within one working day by the communications lead.) Tj T*
+(In most cases the communications lead can write the timeline; otherwise the on-call) Tj T*
+(engineer decides.) Tj T*
+() Tj T*
+(Each status update older than 3 hours is archived in the status page. If the same fault) Tj T*
+(happened before, the platform team should measure the customer impact and tell the) Tj T*
+(incident lead at once. If the outage lasted longer than an hour, the action item is put) Tj T*
+(on hold until the platform team signs it off. The runbook page is updated by the end of) Tj T*
+(the week and shared with the incident lead.) Tj T*
+() Tj T*
+(Report problems to the service owner) Tj T*
+() Tj T*
+(Keep the runbook page for 2 hours) Tj T*
+() Tj T*
+(Action item signed by the reviewer) Tj T*
+() Tj T*
+(See the policy library.) Tj T*
+() Tj T*
+ET
+endstream
+endobj
+xref
+0 8
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000121 00000 n 
+0000000191 00000 n 
+0000000317 00000 n 
+0000002811 00000 n 
+0000002937 00000 n 
+trailer
+<< /Size 8 /Root 1 0 R >>
+startxref
+4815
+%%EOF

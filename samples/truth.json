@@ -1,0 +1,860 @@
+{
+  "categories": {
+    "same_file_name_different_content": [
+      [
+        "product/q3/notes.txt",
+        "product/q4/notes.txt"
+      ]
+    ],
+    "same_topic_different_document": [
+      [
+        "mixed/security-awareness.docx",
+        "archive/incident-postmortem.html"
+      ],
+      [
+        "mixed/security-awareness.docx",
+        "it/postmortem-template-reordered.txt"
+      ],
+      [
+        "mixed/security-awareness.docx",
+        "it/outage-review.txt"
+      ],
+      [
+        "mixed/vendor-onboarding.docx",
+        "mixed/archive/training-plan.docx"
+      ],
+      [
+        "mixed/vendor-onboarding.docx",
+        "hr/onboarding-checklist.md"
+      ],
+      [
+        "mixed/vendor-onboarding.docx",
+        "hr/induction-plan-revised.md"
+      ],
+      [
+        "mixed/vendor-onboarding.docx",
+        "hr/first-week-guide.txt"
+      ],
+      [
+        "mixed/audit-procedure-footer.pdf",
+        "legal/data-retention.html"
+      ],
+      [
+        "mixed/audit-procedure-footer.pdf",
+        "legal/disposal-rules-reordered.html"
+      ],
+      [
+        "mixed/audit-procedure-footer.pdf",
+        "legal/records-policy.html"
+      ],
+      [
+        "mixed/archive/training-plan.docx",
+        "hr/onboarding-checklist.md"
+      ],
+      [
+        "mixed/archive/training-plan.docx",
+        "hr/induction-plan-revised.md"
+      ],
+      [
+        "mixed/archive/training-plan.docx",
+        "hr/first-week-guide.txt"
+      ],
+      [
+        "mixed/supplier-questionnaire.docx",
+        "archive/expense-policy-2025.txt"
+      ],
+      [
+        "mixed/supplier-questionnaire.docx",
+        "finance/travel-expenses-final.txt"
+      ],
+      [
+        "mixed/supplier-questionnaire.docx",
+        "finance/mileage-claims.txt"
+      ],
+      [
+        "mixed/escalation-matrix.pdf",
+        "shared/refund-handling.html"
+      ],
+      [
+        "mixed/escalation-matrix.pdf",
+        "support/returns-policy.html"
+      ],
+      [
+        "mixed/escalation-matrix.pdf",
+        "support/order-cancellation.md"
+      ],
+      [
+        "mixed/escalation-matrix.pdf",
+        "shared/faq.min.json"
+      ],
+      [
+        "downloads/Copy of remote-work-policy.txt",
+        "hr/remote-guidelines-v2.txt"
+      ],
+      [
+        "downloads/Copy of remote-work-policy.txt",
+        "hr/hybrid-rules-copy.txt"
+      ],
+      [
+        "archive/vpn-setup-guide-old.md",
+        "it/vpn-troubleshooting-edited.md"
+      ],
+      [
+        "archive/vpn-setup-guide-old.md",
+        "it/remote-access-handbook-v3.txt"
+      ],
+      [
+        "archive/expense-policy-2025.txt",
+        "finance/travel-expenses-final.txt"
+      ],
+      [
+        "archive/expense-policy-2025.txt",
+        "finance/mileage-claims.txt"
+      ],
+      [
+        "shared/refund-handling.html",
+        "support/returns-policy.html"
+      ],
+      [
+        "shared/refund-handling.html",
+        "support/order-cancellation.md"
+      ],
+      [
+        "shared/refund-handling.html",
+        "shared/faq.min.json"
+      ],
+      [
+        "archive/incident-postmortem.html",
+        "it/postmortem-template-reordered.txt"
+      ],
+      [
+        "archive/incident-postmortem.html",
+        "it/outage-review.txt"
+      ],
+      [
+        "legal/data-retention.html",
+        "legal/disposal-rules-reordered.html"
+      ],
+      [
+        "legal/data-retention.html",
+        "legal/records-policy.html"
+      ],
+      [
+        "hr/onboarding-checklist.md",
+        "hr/induction-plan-revised.md"
+      ],
+      [
+        "hr/onboarding-checklist.md",
+        "hr/first-week-guide.txt"
+      ],
+      [
+        "archive/roadmap-notes-draft.txt",
+        "archive/sprint-review-minutes.txt"
+      ],
+      [
+        "archive/roadmap-notes-draft.txt",
+        "product/q3/notes.txt"
+      ],
+      [
+        "archive/roadmap-notes-draft.txt",
+        "product/q4/notes.txt"
+      ],
+      [
+        "hr/remote-guidelines-v2.txt",
+        "hr/hybrid-rules-copy.txt"
+      ],
+      [
+        "it/vpn-troubleshooting-edited.md",
+        "it/remote-access-handbook-v3.txt"
+      ],
+      [
+        "finance/travel-expenses-final.txt",
+        "finance/mileage-claims.txt"
+      ],
+      [
+        "support/returns-policy.html",
+        "support/order-cancellation.md"
+      ],
+      [
+        "support/returns-policy.html",
+        "shared/faq.min.json"
+      ],
+      [
+        "it/postmortem-template-reordered.txt",
+        "it/outage-review.txt"
+      ],
+      [
+        "legal/disposal-rules-reordered.html",
+        "legal/records-policy.html"
+      ],
+      [
+        "hr/induction-plan-revised.md",
+        "hr/first-week-guide.txt"
+      ],
+      [
+        "archive/sprint-review-minutes.txt",
+        "product/q3/notes.txt"
+      ],
+      [
+        "archive/sprint-review-minutes.txt",
+        "product/q4/notes.txt"
+      ],
+      [
+        "support/order-cancellation.md",
+        "shared/faq.min.json"
+      ],
+      [
+        "product/q3/notes.txt",
+        "product/q4/notes.txt"
+      ]
+    ],
+    "sibling_same_template_other_values": [
+      [
+        "archive/expense-policy-2025.txt",
+        "finance/expense-policy-uk.txt"
+      ],
+      [
+        "downloads/Copy of remote-work-policy.txt",
+        "hr/remote-work-policy-de.txt"
+      ],
+      [
+        "legal/data-retention.html",
+        "legal/data-retention-ca.md"
+      ]
+    ]
+  },
+  "files": {
+    "archive/expense-policy-2025.txt": {
+      "doc_id": "d03",
+      "mtime_ms": 1773035864000,
+      "sha256": "287f8cef283e09bc62581eae2abfc83250c83901f5653685e460cd732fa7fe9b",
+      "size": 2963
+    },
+    "archive/incident-postmortem.html": {
+      "doc_id": "d05",
+      "mtime_ms": 1773504913000,
+      "sha256": "ea0ddf843f5b8ed65ccc63e9dc966cb9bd55b6e803d74d282c3f1d5c43496fa2",
+      "size": 3540
+    },
+    "archive/roadmap-notes-draft.txt": {
+      "doc_id": "d08",
+      "mtime_ms": 1780823439000,
+      "sha256": "45ebf16bb5270763b828f55f06e5ed9502ba93930af1f53ac274a5334dd9a87f",
+      "size": 3418
+    },
+    "archive/sprint-review-minutes.txt": {
+      "doc_id": "d16",
+      "mtime_ms": 1778831906000,
+      "sha256": "caf3a2999b7c8fc0d89600bff6fadb43c98ee74181f379c46c8b0fff68f0ad68",
+      "size": 2780
+    },
+    "archive/vpn-setup-guide-old.md": {
+      "doc_id": "d02",
+      "mtime_ms": 1780994294000,
+      "sha256": "0e9032bbbd61f8a61c0779b1456c7f67b0939726bdd2fcd6fee3585c45982668",
+      "size": 2980
+    },
+    "downloads/Copy of remote-work-policy.txt": {
+      "doc_id": "d01",
+      "mtime_ms": 1784265687000,
+      "sha256": "34929a0bb9037246acf7dfee26d342da54e96e61d4d500644edaf1364a05d7ac",
+      "size": 3437
+    },
+    "downloads/expense-policy final.txt": {
+      "doc_id": "d03",
+      "mtime_ms": 1788765940000,
+      "sha256": "287f8cef283e09bc62581eae2abfc83250c83901f5653685e460cd732fa7fe9b",
+      "size": 2963
+    },
+    "finance/expense-policy-uk.txt": {
+      "doc_id": "s01",
+      "mtime_ms": 1779499684000,
+      "sha256": "29513df3d94347c2344a8e9ad2fe8beda2c8ae59459d5aca3524b41b473a9aee",
+      "size": 2969
+    },
+    "finance/expense-policy.txt": {
+      "doc_id": "d03",
+      "mtime_ms": 1778209743000,
+      "sha256": "287f8cef283e09bc62581eae2abfc83250c83901f5653685e460cd732fa7fe9b",
+      "size": 2963
+    },
+    "finance/mileage-claims.txt": {
+      "doc_id": "d19",
+      "mtime_ms": 1774806293000,
+      "sha256": "89cf37becd1bf48f46c08fb9ba05e532f9019dd7e987423197540b88d0c2bfe5",
+      "size": 3143
+    },
+    "finance/travel-expenses-final.txt": {
+      "doc_id": "d11",
+      "mtime_ms": 1789410747000,
+      "sha256": "c8d3d8e0bd90c09fe30a27c6bbf46a5d8c323f2f19d14d24290b6bad42ea5769",
+      "size": 3224
+    },
+    "finance/travel-expenses.txt": {
+      "doc_id": "d11",
+      "mtime_ms": 1777544296000,
+      "sha256": "87c6b78c272b5d5f8f1f424b5e3cdc77107d55597d36326a131753885d0e3db4",
+      "size": 3009
+    },
+    "hr/first-week-guide.txt": {
+      "doc_id": "d23",
+      "mtime_ms": 1776180687000,
+      "sha256": "c74a8216824f3dbe3b172a9dac0bb30d92d582c5084b4b6818a8007d8a0b0bff",
+      "size": 3702
+    },
+    "hr/hybrid-rules-copy.txt": {
+      "doc_id": "d17",
+      "mtime_ms": 1782167865000,
+      "sha256": "b522b86ee8199d89f6857ff75e0095ede146b8b021678aeeb31680b7c22890de",
+      "size": 3991
+    },
+    "hr/hybrid-rules.txt": {
+      "doc_id": "d17",
+      "mtime_ms": 1778501119000,
+      "sha256": "4c4801d999f6b759d06f4dcb1285d112556aea407013c80ba616b809c91dee9c",
+      "size": 3989
+    },
+    "hr/induction-plan-revised.md": {
+      "doc_id": "d15",
+      "mtime_ms": 1787176193000,
+      "sha256": "640470021368f5345dbb72795913903616a2ba9385089b4cbf644a558aa9bc55",
+      "size": 3195
+    },
+    "hr/induction-plan.md": {
+      "doc_id": "d15",
+      "mtime_ms": 1773881625000,
+      "sha256": "ef288952251c3177acff42611ed5d84b376076fed0a9d00e3e12e1a2f0433221",
+      "size": 3148
+    },
+    "hr/onboarding-checklist.md": {
+      "doc_id": "d07",
+      "mtime_ms": 1788861537000,
+      "sha256": "5bceabd399b900293ff399048554f595d769682969345e0be512e50664fb62c8",
+      "size": 3820
+    },
+    "hr/remote-guidelines-v2.txt": {
+      "doc_id": "d09",
+      "mtime_ms": 1788188009000,
+      "sha256": "92478720544fd034c2aaeeedd8a1efbc28fe5c643a7d868aae695fa183da881b",
+      "size": 3456
+    },
+    "hr/remote-guidelines.md": {
+      "doc_id": "d09",
+      "mtime_ms": 1775728854000,
+      "sha256": "efecc1e76a3d8d23b76ad040bf994f27ca59c2eaa288320fc1121dc7bc7ef56b",
+      "size": 3525
+    },
+    "hr/remote-work-policy-de.txt": {
+      "doc_id": "s02",
+      "mtime_ms": 1787696333000,
+      "sha256": "b3586fd44f8c5e616eb8817e87b1d61af930890ebda1a26ad8b9aafa3e8403ae",
+      "size": 3442
+    },
+    "hr/remote-work-policy.txt": {
+      "doc_id": "d01",
+      "mtime_ms": 1773178466000,
+      "sha256": "34929a0bb9037246acf7dfee26d342da54e96e61d4d500644edaf1364a05d7ac",
+      "size": 3437
+    },
+    "it/incident-postmortem.md": {
+      "doc_id": "d05",
+      "mtime_ms": 1788138063000,
+      "sha256": "250fe7815076fe780590975ce5f05166980fb5cd851640b27576d42f65ca0f03",
+      "size": 2949
+    },
+    "it/incident-postmortem.txt": {
+      "doc_id": "d05",
+      "mtime_ms": 1783142953000,
+      "sha256": "0837980fac807c7aad7c1db3c246bf00b2454562e291bf683116d0b6a31d5724",
+      "size": 2880
+    },
+    "it/outage-review.txt": {
+      "doc_id": "d21",
+      "mtime_ms": 1783703079000,
+      "sha256": "6851ccfcc5a29d0ed40a167d78c4c32e04374fc6d84446560ccb70916544bdf4",
+      "size": 3826
+    },
+    "it/postmortem-template-reordered.txt": {
+      "doc_id": "d13",
+      "mtime_ms": 1779245639000,
+      "sha256": "1e7dfc96992aaa1e06d74458493a507c54d1acf81a7ea66c48c5bd484dad796a",
+      "size": 4255
+    },
+    "it/postmortem-template.txt": {
+      "doc_id": "d13",
+      "mtime_ms": 1774414879000,
+      "sha256": "ae95365528ef08a1d288356b99d64491f4d6f9ef80a67ed1a6a5079d6b846472",
+      "size": 4255
+    },
+    "it/remote-access-handbook-v3.txt": {
+      "doc_id": "d18",
+      "mtime_ms": 1785756179000,
+      "sha256": "91b080d40f7ca02faa474e8e09cc26d39bc39c049d4d7330aac5f7d95c9777c2",
+      "size": 4213
+    },
+    "it/remote-access-handbook.txt": {
+      "doc_id": "d18",
+      "mtime_ms": 1772594569000,
+      "sha256": "062bb4ab3ee92e0f272f3f27d51531b880bdb923658e31d4be91016794e1adbe",
+      "size": 3977
+    },
+    "it/vpn-setup-guide.md": {
+      "doc_id": "d02",
+      "mtime_ms": 1775989199000,
+      "sha256": "0e9032bbbd61f8a61c0779b1456c7f67b0939726bdd2fcd6fee3585c45982668",
+      "size": 2980
+    },
+    "it/vpn-troubleshooting-edited.md": {
+      "doc_id": "d10",
+      "mtime_ms": 1782514135000,
+      "sha256": "1ad2f0ed9a9ed59db0f268d5f75a2e2945158d8922b0ec07f47d9b4dc69aa50c",
+      "size": 3433
+    },
+    "it/vpn-troubleshooting.txt": {
+      "doc_id": "d10",
+      "mtime_ms": 1783573234000,
+      "sha256": "b3f583a0d7dc979785d0e03bf77f636227e87431673103affee0b8d05340b20f",
+      "size": 3362
+    },
+    "legal/data-retention-ca.md": {
+      "doc_id": "s03",
+      "mtime_ms": 1778635863000,
+      "sha256": "ca50e2481e1cd6d073c6b902504850a76a777a6f63488831c6ae714dfd09f617",
+      "size": 3711
+    },
+    "legal/data-retention.html": {
+      "doc_id": "d06",
+      "mtime_ms": 1787341878000,
+      "sha256": "d91dded27a84ff26b3c041626dd1e62e16642806a975210b9fc31366ed18d38d",
+      "size": 4327
+    },
+    "legal/data-retention.md": {
+      "doc_id": "d06",
+      "mtime_ms": 1788651077000,
+      "sha256": "afed0de038fc7ea1f3ede03ff070bbe18465e5c8c8cae839d5006ff9ad920b2e",
+      "size": 3722
+    },
+    "legal/data-retention.txt": {
+      "doc_id": "d06",
+      "mtime_ms": 1783803615000,
+      "sha256": "603353d7c59402f8481c7dfe743bdf1d9d7c37a88f59563c5fae4082cf9900ec",
+      "size": 3651
+    },
+    "legal/disposal-rules-reordered.html": {
+      "doc_id": "d14",
+      "mtime_ms": 1785034869000,
+      "sha256": "7d62ae4a8b9cabc210c4f52a7bc9487c67b3e89f4179a3c86bf07a69f8370622",
+      "size": 4970
+    },
+    "legal/disposal-rules.md": {
+      "doc_id": "d14",
+      "mtime_ms": 1783058857000,
+      "sha256": "f0faf2517c0b548ea5243c715391ccbea04380250184bcd97ff27f8479c11264",
+      "size": 4358
+    },
+    "legal/records-policy.html": {
+      "doc_id": "d22",
+      "mtime_ms": 1787741255000,
+      "sha256": "13b7cdb79dd1b298219664b123cb7b4da9f0566fdd0025dd6c16120dae412482",
+      "size": 3983
+    },
+    "mixed/archive/training-plan.docx": {
+      "doc_id": "b04",
+      "mtime_ms": 1787651118000,
+      "sha256": "c090e62bbd6aafd49bef629fd0764f63a3e81651c1af1f3a8f888714345e930a",
+      "size": 1961
+    },
+    "mixed/audit-procedure-footer.pdf": {
+      "doc_id": "b03",
+      "mtime_ms": 1773508527000,
+      "sha256": "6f0fe36aa78823f2a46930ab041c5735ef138be7e0bb5e5b7c599ed5daddeb1f",
+      "size": 6309
+    },
+    "mixed/audit-procedure.docx": {
+      "doc_id": "b03",
+      "mtime_ms": 1781174541000,
+      "sha256": "10f3cc8fad926c7f6760650cd203095b5c143f80a6e997ebca43b6ac7d5396cc",
+      "size": 2091
+    },
+    "mixed/escalation-matrix.pdf": {
+      "doc_id": "b06",
+      "mtime_ms": 1780928250000,
+      "sha256": "0d2940be5f4d4ffe8c0d633b54af9d23db5f222804678a04f8557a7f8575a205",
+      "size": 5004
+    },
+    "mixed/security-awareness.docx": {
+      "doc_id": "b01",
+      "mtime_ms": 1776383620000,
+      "sha256": "0181c251191b46d6b8211f2467540daf832e8ba31b26001c2d3dc2728c5795ea",
+      "size": 2046
+    },
+    "mixed/security-awareness.pdf": {
+      "doc_id": "b01",
+      "mtime_ms": 1773605793000,
+      "sha256": "03865d339e1b128285c36269b0785f57751fb2485798fc734a36babde7f7c2e1",
+      "size": 5039
+    },
+    "mixed/security-awareness.txt": {
+      "doc_id": "b01",
+      "mtime_ms": 1785379641000,
+      "sha256": "6bcf9b4b15d98f2c99a69aa83a71b7853a0c53127522de187dd8fb0afa2906ac",
+      "size": 3508
+    },
+    "mixed/supplier-questionnaire.docx": {
+      "doc_id": "b05",
+      "mtime_ms": 1785388799000,
+      "sha256": "cc44f7b4f9c76b1e363145ea7bf3ab400a09cd51ccce6a5481986dd327ea5eed",
+      "size": 1839
+    },
+    "mixed/training-plan.docx": {
+      "doc_id": "b04",
+      "mtime_ms": 1773568887000,
+      "sha256": "c090e62bbd6aafd49bef629fd0764f63a3e81651c1af1f3a8f888714345e930a",
+      "size": 1961
+    },
+    "mixed/vendor-onboarding.docx": {
+      "doc_id": "b02",
+      "mtime_ms": 1777236575000,
+      "sha256": "ba30fe94102cffeb73cad90427656ed22ee976d4fd90e8ef1665ae41a7407f6b",
+      "size": 1903
+    },
+    "mixed/vendor-onboarding.md": {
+      "doc_id": "b02",
+      "mtime_ms": 1773999909000,
+      "sha256": "df1e49c6b9210fdbe11bd4c3f56c67b6edab0cdf79e0b4836581d601b2ddc49c",
+      "size": 3114
+    },
+    "product/q3/notes.txt": {
+      "doc_id": "d24",
+      "mtime_ms": 1777368067000,
+      "sha256": "924413cf37a7496c9e801376b505fb254ff3f55ec2a53ff6306bde7311853cf9",
+      "size": 3442
+    },
+    "product/q3/roadmap-notes.txt": {
+      "doc_id": "d08",
+      "mtime_ms": 1783577348000,
+      "sha256": "c68f1ff1a8be9d6922dabc47b1fd7786ef59826c691d79df2fc51db41283f577",
+      "size": 3418
+    },
+    "product/q3/sprint-review.txt": {
+      "doc_id": "d16",
+      "mtime_ms": 1787794135000,
+      "sha256": "8011db97f84cebe56435810da6192c7b19e1e8568b2480ed1c5a455c478ec7e9",
+      "size": 2728
+    },
+    "product/q4/notes.txt": {
+      "doc_id": "d25",
+      "mtime_ms": 1774496189000,
+      "sha256": "aa7ea36adec46dee68d4bfe7c560bf9541eee07f6648dabd9fcf0c016a5d8a66",
+      "size": 2882
+    },
+    "shared/expense-policy.txt": {
+      "doc_id": "d03",
+      "mtime_ms": 1775926483000,
+      "sha256": "287f8cef283e09bc62581eae2abfc83250c83901f5653685e460cd732fa7fe9b",
+      "size": 2963
+    },
+    "shared/faq.min.json": {
+      "doc_id": "j01",
+      "mtime_ms": 1782809214000,
+      "sha256": "49e94f909db91820f92caf13500fadec38342b8d9979d4bbea640477bf42cdf1",
+      "size": 2301
+    },
+    "shared/hybrid-rules-2026.md": {
+      "doc_id": "d17",
+      "mtime_ms": 1777884849000,
+      "sha256": "0ded6cfd54e9965a9b7360af0e3dedc30b01a4ac84fc7ce9864c5a9dfa7e2630",
+      "size": 4204
+    },
+    "shared/onboarding-checklist.html": {
+      "doc_id": "d07",
+      "mtime_ms": 1782782116000,
+      "sha256": "8983cc95e45df0907ab18434df051ad9da7d5795a98ee6da270f6ad138e3ffd1",
+      "size": 4421
+    },
+    "shared/refund-handling.html": {
+      "doc_id": "d04",
+      "mtime_ms": 1788737913000,
+      "sha256": "f8cfa59a896040e851109e52a1c4a13805cbd405524b285d0ca1937aa7ab7ff9",
+      "size": 3380
+    },
+    "shared/remote-work-policy (1).txt": {
+      "doc_id": "d01",
+      "mtime_ms": 1778065224000,
+      "sha256": "34929a0bb9037246acf7dfee26d342da54e96e61d4d500644edaf1364a05d7ac",
+      "size": 3437
+    },
+    "support/faq.json": {
+      "doc_id": "j01",
+      "mtime_ms": 1783904906000,
+      "sha256": "96064c19b3a3e4e94aad3dd6c642112b29360668589724a39c7138ff845bb63b",
+      "size": 2521
+    },
+    "support/order-cancellation.md": {
+      "doc_id": "d20",
+      "mtime_ms": 1789068084000,
+      "sha256": "2758a6877af6b982444798444c2f5a39d350425e570886035d874f1b3c6e4b68",
+      "size": 3647
+    },
+    "support/refund-handling.html": {
+      "doc_id": "d04",
+      "mtime_ms": 1773263786000,
+      "sha256": "f8cfa59a896040e851109e52a1c4a13805cbd405524b285d0ca1937aa7ab7ff9",
+      "size": 3380
+    },
+    "support/returns-policy.html": {
+      "doc_id": "d12",
+      "mtime_ms": 1783914810000,
+      "sha256": "455af8b6d8aad89c4a8c9c0a3615c7e468d1c58e99a1cb3b7e6569f2ca939e3d",
+      "size": 3871
+    },
+    "support/returns-policy.md": {
+      "doc_id": "d12",
+      "mtime_ms": 1787046125000,
+      "sha256": "e00075ed6de9fdacaf994851f1d816debf5a1b46316ec51d0aae2182f549ad84",
+      "size": 3501
+    }
+  },
+  "generator": "tools/make_corpus.py",
+  "groups": [
+    {
+      "doc_id": "b01",
+      "edit": null,
+      "intensity": null,
+      "kind": "format",
+      "members": [
+        "mixed/security-awareness.docx",
+        "mixed/security-awareness.pdf",
+        "mixed/security-awareness.txt"
+      ]
+    },
+    {
+      "doc_id": "b02",
+      "edit": null,
+      "intensity": null,
+      "kind": "format",
+      "members": [
+        "mixed/vendor-onboarding.docx",
+        "mixed/vendor-onboarding.md"
+      ]
+    },
+    {
+      "doc_id": "b03",
+      "edit": "header and footer added",
+      "intensity": "medium",
+      "kind": "near",
+      "members": [
+        "mixed/audit-procedure-footer.pdf",
+        "mixed/audit-procedure.docx"
+      ]
+    },
+    {
+      "doc_id": "b04",
+      "edit": null,
+      "intensity": null,
+      "kind": "exact",
+      "members": [
+        "mixed/archive/training-plan.docx",
+        "mixed/training-plan.docx"
+      ]
+    },
+    {
+      "doc_id": "d01",
+      "edit": null,
+      "intensity": null,
+      "kind": "exact",
+      "members": [
+        "downloads/Copy of remote-work-policy.txt",
+        "hr/remote-work-policy.txt",
+        "shared/remote-work-policy (1).txt"
+      ]
+    },
+    {
+      "doc_id": "d02",
+      "edit": null,
+      "intensity": null,
+      "kind": "exact",
+      "members": [
+        "archive/vpn-setup-guide-old.md",
+        "it/vpn-setup-guide.md"
+      ]
+    },
+    {
+      "doc_id": "d03",
+      "edit": null,
+      "intensity": null,
+      "kind": "exact",
+      "members": [
+        "archive/expense-policy-2025.txt",
+        "downloads/expense-policy final.txt",
+        "finance/expense-policy.txt",
+        "shared/expense-policy.txt"
+      ]
+    },
+    {
+      "doc_id": "d04",
+      "edit": null,
+      "intensity": null,
+      "kind": "exact",
+      "members": [
+        "shared/refund-handling.html",
+        "support/refund-handling.html"
+      ]
+    },
+    {
+      "doc_id": "d05",
+      "edit": null,
+      "intensity": null,
+      "kind": "format",
+      "members": [
+        "archive/incident-postmortem.html",
+        "it/incident-postmortem.md",
+        "it/incident-postmortem.txt"
+      ]
+    },
+    {
+      "doc_id": "d06",
+      "edit": null,
+      "intensity": null,
+      "kind": "format",
+      "members": [
+        "legal/data-retention.html",
+        "legal/data-retention.md",
+        "legal/data-retention.txt"
+      ]
+    },
+    {
+      "doc_id": "d07",
+      "edit": null,
+      "intensity": null,
+      "kind": "format",
+      "members": [
+        "hr/onboarding-checklist.md",
+        "shared/onboarding-checklist.html"
+      ]
+    },
+    {
+      "doc_id": "d08",
+      "edit": "2 typos",
+      "intensity": "light",
+      "kind": "near",
+      "members": [
+        "archive/roadmap-notes-draft.txt",
+        "product/q3/roadmap-notes.txt"
+      ]
+    },
+    {
+      "doc_id": "d09",
+      "edit": "3 typos",
+      "intensity": "light",
+      "kind": "near",
+      "members": [
+        "hr/remote-guidelines-v2.txt",
+        "hr/remote-guidelines.md"
+      ]
+    },
+    {
+      "doc_id": "d10",
+      "edit": "5 typos",
+      "intensity": "medium",
+      "kind": "near",
+      "members": [
+        "it/vpn-troubleshooting-edited.md",
+        "it/vpn-troubleshooting.txt"
+      ]
+    },
+    {
+      "doc_id": "d11",
+      "edit": "header and footer added",
+      "intensity": "medium",
+      "kind": "near",
+      "members": [
+        "finance/travel-expenses-final.txt",
+        "finance/travel-expenses.txt"
+      ]
+    },
+    {
+      "doc_id": "d12",
+      "edit": "header and footer added",
+      "intensity": "medium",
+      "kind": "near",
+      "members": [
+        "support/returns-policy.html",
+        "support/returns-policy.md"
+      ]
+    },
+    {
+      "doc_id": "d13",
+      "edit": "two sections swapped",
+      "intensity": "medium",
+      "kind": "near",
+      "members": [
+        "it/postmortem-template-reordered.txt",
+        "it/postmortem-template.txt"
+      ]
+    },
+    {
+      "doc_id": "d14",
+      "edit": "two sections swapped",
+      "intensity": "medium",
+      "kind": "near",
+      "members": [
+        "legal/disposal-rules-reordered.html",
+        "legal/disposal-rules.md"
+      ]
+    },
+    {
+      "doc_id": "d15",
+      "edit": "2 sentences rewritten",
+      "intensity": "medium",
+      "kind": "near",
+      "members": [
+        "hr/induction-plan-revised.md",
+        "hr/induction-plan.md"
+      ]
+    },
+    {
+      "doc_id": "d16",
+      "edit": "2 sentences rewritten",
+      "intensity": "medium",
+      "kind": "near",
+      "members": [
+        "archive/sprint-review-minutes.txt",
+        "product/q3/sprint-review.txt"
+      ]
+    },
+    {
+      "doc_id": "d17",
+      "edit": "3 typos; 3 typos plus footer",
+      "intensity": "medium",
+      "kind": "near",
+      "members": [
+        "hr/hybrid-rules-copy.txt",
+        "hr/hybrid-rules.txt",
+        "shared/hybrid-rules-2026.md"
+      ]
+    },
+    {
+      "doc_id": "d18",
+      "edit": "6 typos, header, footer, 2 sentences rewritten",
+      "intensity": "heavy",
+      "kind": "near",
+      "members": [
+        "it/remote-access-handbook-v3.txt",
+        "it/remote-access-handbook.txt"
+      ]
+    },
+    {
+      "doc_id": "j01",
+      "edit": null,
+      "intensity": null,
+      "kind": "format",
+      "members": [
+        "shared/faq.min.json",
+        "support/faq.json"
+      ]
+    }
+  ],
+  "note": "Synthetic. Truth is defined by doc_id (same doc_id = same document). Edits are rule-based and not tuned to a threshold.",
+  "seed": 20261127
+}

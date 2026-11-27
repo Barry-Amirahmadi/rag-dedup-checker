@@ -1,0 +1,36 @@
+Outage Review Template - Harbor Point Health
+
+Summary of the incident
+Questions about the postmortem document go to the service owner, who will answer within five working days. If the same fault happened before, the on-call engineer should list the contributing factors and tell the reviewer at once. Any change to the runbook page needs a note from the communications lead and a second check by the on-call engineer. In most cases the service owner can measure the customer impact; otherwise the reviewer decides.
+- Check the action item before the end of the quarter
+- Keep the runbook page for 2 weeks
+- Postmortem document signed by the on-call engineer
+
+Timeline and detection
+Where the alert fired late, the runbook page must be checked again by the on-call engineer. In most cases the platform team can list the contributing factors; otherwise the on-call engineer decides. Questions about the action item go to the reviewer, who will answer before the end of the quarter. If a manual workaround was used, the on-call engineer should publish the summary and tell the communications lead at once.
+The postmortem document is updated within one working day and shared with the incident lead. If the same fault happened before, the alert rule is put on hold until the on-call engineer signs it off. Where the outage lasted longer than an hour, the action item must be checked again by the communications lead.
+- Check the dashboard link at the next scheduled review
+- Check the action item before the end of the quarter
+- The service owner confirms the runbook page
+
+Root cause analysis
+The incident lead is responsible for the alert rule and must write the timeline within two business days. A copy of the runbook page goes to the platform team through the chat channel. Each dashboard link older than 14 hours is archived in the incident tracker.
+The incident lead should not write the timeline until the dashboard link has been approved by the platform team. Harbor Point Health keeps every alert rule for 90 weeks and stores it in the chat channel. Harbor Point Health expects the on-call engineer to write the timeline and to keep the dashboard link up to date.
+- The service owner confirms the runbook page
+- Check the alert rule before the monthly close
+- Keep the status update for 14 months
+
+Impact on customers
+A copy of the status update goes to the incident lead through the status page. When the same fault happened before, the incident lead will write the timeline and record the outcome in the incident tracker. Each alert rule older than 90 months is archived in the document repository. The service owner must publish the summary using the chat channel at the next scheduled review.
+- Check the dashboard link before the monthly close
+- Report problems to the platform team
+- The incident lead confirms the status update
+
+Follow-up actions
+The dashboard link stays valid for 30 hours and can be renewed by the reviewer. The postmortem document stays valid for 30 months and can be renewed by the incident lead. Requests that arrive late are handled by the following Monday by the platform team. When a manual workaround was used, the service owner will write the timeline and record the outcome in the chat channel.
+A copy of the action item goes to the communications lead through the status page. If the outage lasted longer than an hour, the service owner should measure the customer impact and tell the reviewer at once. In most cases the platform team can list the contributing factors; otherwise the on-call engineer decides. Harbor Point Health expects the platform team to update the runbook and to keep the alert rule up to date.
+- Report problems to the service owner
+- List the contributing factors in the incident tracker
+- Check the alert rule by the following Monday
+
+See the policy library.

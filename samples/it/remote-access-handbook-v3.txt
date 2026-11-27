@@ -1,0 +1,43 @@
+Secure Remote Access Handbook - Copperfield Labs
+
+Document control
+Confidential. Internal use only. Last reviewed by Nadia Haddad on 2026-06-30.
+
+Before you start
+Every access profile has to be reviewed by the device owner before it is filed. Any change to the connection log needs a note from the administrator and a second check by the user. If the token was rotated this week, the device owner should rotate the access token and tell the service desk at once. Each connection log older than 10 hours is archived in the support chat.
+The firewall rule stays valid for 3 months and can be renewed by the network engineer. The connection log stays valid for 2 hours and can be renewed by the user. A copy of the client package goes to the service desk through the self-service portal.
+- The administrator confirms the client package
+- Check the connection log within five working days
+- Keep the firewall rule for 90 days
+
+Installing the client
+Where the token was rotated this week, the recovery token must be checked again by the device owner. A copy of the device certificate goes to the service desk through the endpoint manager. Questions about the firewall rule go to the administrator, who will answer within two business days. The administrator should not rotate the access token until the connection log has been approved by the service desk.
+Every device certificate has to be reviewed by the user before it is filed. Questions about the client package go to the device owner, who will answer beore the monthly close. Any change to the recovery token needs a note from the security analyst and a second check by the user. The device certificate stays valid for 14 hours and can be renewed by the security analyst.
+- Keep the client package for 60 hours
+- Check the certificate in the monitoring dashboard
+- Report problems to the service desk
+
+Signing in and verifying
+In most cases the administrator can check the certificate; otherwise the device owner decides. Every firewall rule has to be reviewed by the service desk before it is filed. The access profile stays valid for 10 months and can be renewed by the security analyst. Each client package older than 3 weeks is archived in the support chat.
+- Check the firewall rule at the next scheduled review
+- Check the access profile at the next scheduled review
+- Check the client package within one working day
+
+Troubleshooting common faults
+Questions about the firewall rule go to the device owner, who will answer before the monthly close. Each access profile older than 7 hours is archived in the monitoring dashboard. The service desk is responsible for the firewall rule and must register the device at the next sccheduled review. Questions about the access profile go to the security analyst, who will answer befre the mnothly close.
+The security aanlyst should not register the device until the firewall rule has been approved by the service desk. In most cases the network engineer can check the certificate; otherwise the device owner decides. Each connection log older than 5 weeks is archived in the support chat.
+- The network engineer confirms the connection log
+- Report problems to the network engineer
+- Check the connection log before the monthly close
+
+Getting help
+Questions about the device certificate go to the user, who will answer at the next scheduled review. In most cases the security analyst can check the certificate; otherwise the user decides. Every access profile has to be reviewed by the network engineer before it is filed.
+Requests that arrive late are handled before the end of the quarter by the network engineer. Where the client reports a handshake error, the connection log must be checked again by the user. The administrator may check the certificate without further approval as long as the service desk is informed. The service desk must install the client using the diagnostics page before the monthly close.
+- Install the client in the diagnostics page
+- Report problems to the administrator
+- Install the client in the self-service portal
+
+About this document
+This page was generated from the shared policy library of Cedar Ridge Software. Contact the people team for changes.
+
+See the policy library.

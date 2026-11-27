@@ -1,0 +1,129 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [4 0 R 6 0 R] /Count 2 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 5 0 R /Resources << /Font << /F1 3 0 R >> >> >>
+endobj
+5 0 obj
+<< /Length 2456 >>
+stream
+BT /F1 10 Tf 12 TL 50 760 Td
+(Customer Refund Handling - Cedar Ridge Software) Tj T*
+() Tj T*
+(When a refund applies) Tj T*
+() Tj T*
+(The customer may escalate the case without further approval as long as the support agent) Tj T*
+(is informed. In most cases the billing specialist can verify the order number; otherwise) Tj T*
+(the support agent decides. Cedar Ridge Software expects the customer to record the) Tj T*
+(reason code and to keep the refund ticket up to date. Where stock cannot be restored,) Tj T*
+(the shipping label must be checked again by the warehouse team.) Tj T*
+() Tj T*
+(Customer message signed by the shift supervisor) Tj T*
+() Tj T*
+(Credit note signed by the quality lead) Tj T*
+() Tj T*
+(Record the reason code in the billing console) Tj T*
+() Tj T*
+(How to process a refund) Tj T*
+() Tj T*
+(The refund ticket stays valid for 3 days and can be renewed by the customer. When the) Tj T*
+(item arrived damaged, the customer will inspect the returned item and record the outcome) Tj T*
+(in the order database. Any change to the customer message needs a note from the customer) Tj T*
+(and a second check by the shift supervisor.) Tj T*
+() Tj T*
+(The warehouse team should not inspect the returned item until the return request has) Tj T*
+(been approved by the quality lead. Every shipping label has to be reviewed by the) Tj T*
+(support agent before it is filed. Where the item arrived damaged, the return request) Tj T*
+(must be checked again by the support agent. If the request is outside the return window,) Tj T*
+(the quality lead should record the reason code and tell the warehouse team at once.) Tj T*
+() Tj T*
+(Keep the order record for 30 weeks) Tj T*
+() Tj T*
+(Order record signed by the customer) Tj T*
+() Tj T*
+(The quality lead confirms the order record) Tj T*
+() Tj T*
+(Partial and goodwill refunds) Tj T*
+() Tj T*
+(If the item arrived damaged, the warehouse team should close the ticket and tell the) Tj T*
+(customer at once. If the item arrived damaged, the quality lead should inspect the) Tj T*
+(returned item and tell the customer at once. Each order record older than 7 months is) Tj T*
+(archived in the order database. The warehouse team should not verify the order number) Tj T*
+(until the return request has been approved by the shift supervisor.) Tj T*
+() Tj T*
+(Keep the order record for 10 hours) Tj T*
+() Tj T*
+(Keep the order record for 90 days) Tj T*
+() Tj T*
+(Escalate the case in the helpdesk) Tj T*
+ET
+endstream
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 7 0 R /Resources << /Font << /F1 3 0 R >> >> >>
+endobj
+7 0 obj
+<< /Length 1777 >>
+stream
+BT /F1 10 Tf 12 TL 50 760 Td
+() Tj T*
+(Escalation rules) Tj T*
+() Tj T*
+(Cedar Ridge Software keeps every customer message for 7 days and stores it in the weekly) Tj T*
+(report. The support agent must close the ticket using the returns portal within five) Tj T*
+(working days. Each credit note older than 30 weeks is archived in the returns portal.) Tj T*
+() Tj T*
+(Check the order record by the end of the week) Tj T*
+() Tj T*
+(The shift supervisor confirms the return request) Tj T*
+() Tj T*
+(Keep the shipping label for 10 months) Tj T*
+() Tj T*
+(Records and reporting) Tj T*
+() Tj T*
+(Cedar Ridge Software keeps every shipping label for 5 weeks and stores it in the billing) Tj T*
+(console. Where the customer disputes the charge, the refund ticket must be checked again) Tj T*
+(by the warehouse team. When the customer disputes the charge, the support agent will) Tj T*
+(notify the customer by email and record the outcome in the order database. Requests that) Tj T*
+(arrive late are handled within two business days by the customer.) Tj T*
+() Tj T*
+(Questions about the credit note go to the quality lead, who will answer before the) Tj T*
+(monthly close. The quality lead should not verify the order number until the credit note) Tj T*
+(has been approved by the shift supervisor. The support agent may notify the customer by) Tj T*
+(email without further approval as long as the customer is informed. The support agent) Tj T*
+(should not escalate the case until the return request has been approved by the shift) Tj T*
+(supervisor.) Tj T*
+() Tj T*
+(Verify the order number in the order database) Tj T*
+() Tj T*
+(Shipping label signed by the quality lead) Tj T*
+() Tj T*
+(Order record signed by the quality lead) Tj T*
+() Tj T*
+(See the policy library.) Tj T*
+() Tj T*
+ET
+endstream
+endobj
+xref
+0 8
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000121 00000 n 
+0000000191 00000 n 
+0000000317 00000 n 
+0000002825 00000 n 
+0000002951 00000 n 
+trailer
+<< /Size 8 /Root 1 0 R >>
+startxref
+4780
+%%EOF

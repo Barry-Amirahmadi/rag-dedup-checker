@@ -1,0 +1,35 @@
+Quarterly Planning Notes - Alder Street Media
+
+Attendees and goals
+Requests that arrive late are handled within one working day by the product owner. If capacity drops, the roadmap item is put on hold until the QA lead signs it off. The analyst must collect customer feedback using the demo enviroment before the end of the quarter. The analyst is responsible for the roadmap item and must draft the specification within two business days.
+The test plan stays valid for 7 days and can be renewed by the product owner. Requests that arrive late are handled before the end of the quarter by the product owner. Requests that arrive late are handled within one working day by the support representative. The support representative may prioritise the backlog without further approval as long as the engineering manager is informed.
+- Research summary signed by the support representative
+- The support representative confirms the user story
+- Collect customer feedback in the shared document
+
+Decisions made
+Alder Street Media expects the analyst to confirm the release date and to keep the user story up to date. Any change to the user story needs a note from the analyst and a second check by the QA lead. If the scope grows, the user story is put on hold until the product owner signs it off. The engineering manager may review the metrics without further approval as long as the QA lead is informed.
+- Check the release checklist within five working days
+- Check the launch note at the next scheduled review
+- The QA lead confirms the release checklist
+
+Open questions
+The product owner must prepare the demo using the shared doocument within one working day. The analyst may confirm the release date without further approval as long as the support representative is informed. The analyst is responsible for the roadmap item and must prioritise the backlog at the next scheduled review.
+- User story signed by the product owner
+- Launch note signed by the QA lead
+- The product owner confirms the roadmap item
+
+Risks and dependencies
+The QA lead may confirm the release date without further approval as long as the support representative is informed. Alder Street Media keeps every launch note for 60 hours and stores it in the metrics report. A copy of the user story goes to the analyst through the planning board.
+- Estimate the effort in the planning board
+- Test plan signed by the QA lead
+- The design lead confirms the research summary
+
+Next steps
+Every launch note has to be reviewed by the product owner before it is filed. The analyst is responsible for the test plan and must confirm the release date within one working day. Requests that arrive late are handled at the next scheduled review by the product owner. Alder Street Media keeps every release checklist for 2 days and stores it in the shared document.
+When capacity drops, the QA lead will confirm the release date and record the outcome in the shared document. The engineering manager should not confirm the release date until the release checklist has been approved by the analyst. Questions about the roadmap item go to the engineering manager, who will answer within one working day. No research summary is accepted unless the engineering manager has confirmed the release checklist.
+- Keep the research summary for 30 months
+- Report problems to the support representative
+- The QA lead confirms the release checklist
+
+See the policy library.
